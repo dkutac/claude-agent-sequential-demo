@@ -1,0 +1,12 @@
+[project]
+name = "claude-agent-sequential-demo"
+version = "0.1.0"
+description = "Simple sequential 3-agent workflow using the Claude Agent SDK"
+requires-python = ">=3.10"
+dependencies = [
+  "claude-agent-sdk>=0.1.72",
+  "python-dotenv>=1.0.1"
+]
+
+[tool.uv]
+package = false
